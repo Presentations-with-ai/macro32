@@ -1,0 +1,2 @@
+# macro32
+Macro
